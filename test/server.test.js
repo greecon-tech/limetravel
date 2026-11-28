@@ -267,3 +267,25 @@ test('foto të licencuara me kredit, hartë interaktive pas klikimit dhe CSP pë
   const priv = await (await get(server, '/privatesia')).text();
   assert.ok(priv.includes('OpenStreetMap'));
 });
+
+test('SEO: titluj, përshkrime, kanonike, një H1 dhe JSON-LD i vlefshëm në çdo faqe të sitemap-it', async (t) => {
+  const server = await listen({});
+  t.after(() => server.close());
+  const sitemap = await (await get(server, '/sitemap.xml')).text();
+  const urls = [...sitemap.matchAll(/<loc>https:\/\/www\.limetravel\.al([^<]*)<\/loc>/g)].map((m) => m[1]);
+  assert.ok(urls.length >= 30);
+  const titles = new Map();
+  for (const url of urls) {
+    const html = await (await get(server, url)).text();
+    const title = html.match(/<title>([^<]*)<\/title>/)[1];
+    const desc = html.match(/<meta name="description" content="([^"]*)"/)[1];
+    assert.ok(title.length >= 20 && title.length <= 65, `titulli ${url}: ${title.length}`);
+    assert.ok(desc.length >= 70 && desc.length <= 160, `përshkrimi ${url}: ${desc.length}`);
+    assert.ok(html.includes(`<link rel="canonical" href="https://www.limetravel.al${url}">`), `kanonike ${url}`);
+    assert.strictEqual((html.match(/<h1[ >]/g) || []).length, 1, `H1 ${url}`);
+    for (const block of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) JSON.parse(block[1]);
+    titles.set(title, (titles.get(title) || []).concat(url));
+  }
+  const dupes = [...titles].filter(([, list]) => list.length > 1 && !list.every((u) => /privacy$/.test(u)));
+  assert.deepStrictEqual(dupes, [], 'tituj të dyfishtë');
+});

@@ -1,6 +1,6 @@
 {
- "attr.limetravel-udhetime-te-menduara": "LimeTravel: viaggi pensati con cura, dall’idea al ritorno. Informazioni chiare, consigli selezionati e una persona reale che segue la Sua richiesta.",
- "attr.limetravel-udheto-me-shije": "LimeTravel — Viaggia con gusto. Torna con i ricordi.",
+ "attr.limetravel-udhetime-te-menduara": "Viaggi turistici, biglietti aerei e servizi per visti turistici dall’Albania. Informazioni chiare e una persona reale che segue la Sua richiesta.",
+ "attr.limetravel-udheto-me-shije": "LimeTravel — Viaggi turistici, biglietti aerei e visti",
  "attr.udhetime-te-menduara-me": "Viaggi pensati con cura, dall’idea al ritorno. Ci indichi le date; Le proponiamo le opzioni.",
  "attr.cfare-gjeni-ne-cdo": "Che cosa trova in ogni proposta",
  "attr.p-sh-city-break": "ad es. city break, mare, “non lo so ancora”",
@@ -228,5 +228,9 @@
  "js.copy_failed": "Copia automatica non riuscita. Il messaggio è selezionato: lo copi e ce lo invii.",
  "header.destinacione": "Destinazioni",
  "header.aktivitete": "Attività",
- "privatesia.map-note": "Le pagine delle destinazioni hanno una mappa facoltativa. Viene caricata da OpenStreetMap solo quando scegli di mostrarla e, in quel momento, il tuo browser si collega ai server di OpenStreetMap, che possono vedere il tuo indirizzo IP."
+ "privatesia.map-note": "Le pagine delle destinazioni hanno una mappa facoltativa. Viene caricata da OpenStreetMap solo quando scegli di mostrarla e, in quel momento, il tuo browser si collega ai server di OpenStreetMap, che possono vedere il tuo indirizzo IP.",
+ "site.services": "Servizi di LimeTravel",
+ "site.service-trips": "Viaggi turistici",
+ "site.service-flights": "Biglietti aerei",
+ "site.service-visas": "Servizi per visti turistici"
 }

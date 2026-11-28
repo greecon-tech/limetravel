@@ -1,7 +1,7 @@
 {
   "sq": {
     "blog": "Blog",
-    "index_title": "Blog — LimeTravel",
+    "index_title": "Blog për udhëtime, bileta avioni dhe viza — LimeTravel",
     "index_description": "Udhëzues dhe ndryshime rregullash për udhëtime, bileta avioni dhe viza turistike, nga LimeTravel, me burime të verifikueshme.",
     "index_h1": "Udhëto me informacion të saktë.",
     "index_lead": "Udhëzues, ndryshime rregullash dhe këshilla praktike për udhëtime, bileta avioni dhe viza turistike. Çdo artikull ka burime zyrtare dhe datën e rishikimit.",
@@ -31,7 +31,7 @@
   },
   "en": {
     "blog": "Blog",
-    "index_title": "Blog — LimeTravel",
+    "index_title": "Blog: travel, flights and visas from Albania — LimeTravel",
     "index_description": "Guides and rule changes for travel, flights and tourist visas from LimeTravel, with verifiable sources.",
     "index_h1": "Travel with accurate information.",
     "index_lead": "Guides, rule changes and practical advice on travel, flights and tourist visas. Every article cites official sources and shows when it was last reviewed.",

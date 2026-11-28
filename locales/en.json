@@ -1,6 +1,6 @@
 {
- "attr.limetravel-udhetime-te-menduara": "LimeTravel: thoughtfully planned journeys, from the first idea to the return home. Clear information, curated recommendations and a real person following your request.",
- "attr.limetravel-udheto-me-shije": "LimeTravel — Travel with taste. Return with memories.",
+ "attr.limetravel-udhetime-te-menduara": "Tourist trips, flight tickets and tourist visa services from Albania. Clear information and a real person who follows your request until you return.",
+ "attr.limetravel-udheto-me-shije": "LimeTravel — Tourist trips, flight tickets and visas",
  "attr.udhetime-te-menduara-me": "Thoughtfully planned journeys, from the first idea to the return home. Tell us your dates and we will propose the options.",
  "attr.cfare-gjeni-ne-cdo": "What you will find in every proposal",
  "attr.p-sh-city-break": "e.g. city break, seaside, “not sure yet”",
@@ -228,5 +228,9 @@
  "js.copy_failed": "It could not be copied automatically. The message is selected — please copy it and send it to us.",
  "header.destinacione": "Destinations",
  "header.aktivitete": "Activities",
- "privatesia.map-note": "Destination pages have an optional map. It loads from OpenStreetMap only when you choose to show it, and at that point your browser connects to OpenStreetMap servers, which can see your IP address."
+ "privatesia.map-note": "Destination pages have an optional map. It loads from OpenStreetMap only when you choose to show it, and at that point your browser connects to OpenStreetMap servers, which can see your IP address.",
+ "site.services": "LimeTravel services",
+ "site.service-trips": "Tourist trips",
+ "site.service-flights": "Flight tickets",
+ "site.service-visas": "Tourist visa services"
 }

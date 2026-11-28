@@ -1,6 +1,6 @@
 {
- "attr.limetravel-udhetime-te-menduara": "LimeTravel: Reisen, mit Sorgfalt durchdacht – von der Idee bis zur Rückkehr. Klare Informationen, kuratierte Empfehlungen und ein echter Mensch, der Ihre Anfrage begleitet.",
- "attr.limetravel-udheto-me-shije": "LimeTravel — Reise mit Geschmack. Kehre mit Erinnerungen zurück.",
+ "attr.limetravel-udhetime-te-menduara": "Reisen, Flugtickets und Visa-Service aus Albanien. Klare Informationen und eine reale Person, die Ihre Anfrage bis zur Rückkehr begleitet.",
+ "attr.limetravel-udheto-me-shije": "LimeTravel — Reisen, Flugtickets und Visa-Service",
  "attr.udhetime-te-menduara-me": "Reisen, mit Sorgfalt durchdacht – von der Idee bis zur Rückkehr. Nennen Sie uns Ihre Daten; wir schlagen Ihnen die Optionen vor.",
  "attr.cfare-gjeni-ne-cdo": "Was Sie in jedem Angebot finden",
  "attr.p-sh-city-break": "z. B. City-Break, Meer, „noch unentschlossen“",
@@ -228,5 +228,9 @@
  "js.copy_failed": "Das automatische Kopieren hat nicht funktioniert. Die Nachricht ist markiert – kopieren Sie sie und senden Sie sie uns.",
  "header.destinacione": "Reiseziele",
  "header.aktivitete": "Aktivitäten",
- "privatesia.map-note": "Die Seiten der Reiseziele enthalten eine optionale Karte. Sie wird nur geladen, wenn Sie sie anzeigen lassen; dann verbindet sich Ihr Browser mit den Servern von OpenStreetMap, die Ihre IP-Adresse sehen können."
+ "privatesia.map-note": "Die Seiten der Reiseziele enthalten eine optionale Karte. Sie wird nur geladen, wenn Sie sie anzeigen lassen; dann verbindet sich Ihr Browser mit den Servern von OpenStreetMap, die Ihre IP-Adresse sehen können.",
+ "site.services": "Leistungen von LimeTravel",
+ "site.service-trips": "Reisen",
+ "site.service-flights": "Flugtickets",
+ "site.service-visas": "Visa-Service für Touristenvisa"
 }

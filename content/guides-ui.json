@@ -5,14 +5,16 @@
       "index_title": "Destinacione në Shqipëri — LimeTravel",
       "index_description": "Destinacione në Shqipëri me të dhëna praktike, ide itineraresh dhe burime zyrtare. Na shkruani për kërkesën tuaj.",
       "index_h1": "Destinacione në Shqipëri.",
-      "index_lead": "Alpet, bregdeti dhe qytetet e trashëgimisë: informacion praktik, ide itineraresh dhe burime zyrtare. Çmimi dhe disponueshmëria konfirmohen pas verifikimit."
+      "index_lead": "Alpet, bregdeti dhe qytetet e trashëgimisë: informacion praktik, ide itineraresh dhe burime zyrtare. Çmimi dhe disponueshmëria konfirmohen pas verifikimit.",
+      "index_intro": "Shqipëria ka Alpet në veri, bregdetin Jonian në jug dhe qytete të vjetra me trashëgimi të njohur nga UNESCO. Faqet më poshtë përmbledhin për çdo destinacion vendndodhjen, sezonin, mënyrën si arrihet nga Tirana dhe një ide itinerari, me burime zyrtare që mund t'i kontrolloni vetë. Çmimi i një udhëtimi nuk shënohet këtu: konfirmohet pas verifikimit të datave, disponueshmërisë dhe kushteve. Nëse keni një datë ose një ide, na shkruani për kërkesën tuaj dhe ju propozojmë opsionet."
     },
     "activity": {
       "eyebrow": "Aktivitete",
       "index_title": "Aktivitete në Shqipëri — LimeTravel",
       "index_description": "Ecje në natyrë, zbulim kulturor dhe aktivitete të tjera në Shqipëri, me informacion praktik dhe burime zyrtare.",
       "index_h1": "Aktivitete në Shqipëri.",
-      "index_lead": "Mënyra për ta njohur Shqipërinë: ecje në natyrë, qytete trashëgimie dhe më shumë. Çdo faqe ka burime dhe datën e rishikimit."
+      "index_lead": "Mënyra për ta njohur Shqipërinë: ecje në natyrë, qytete trashëgimie dhe më shumë. Çdo faqe ka burime dhe datën e rishikimit.",
+      "index_intro": "Aktivitetet më poshtë tregojnë mënyra të ndryshme për ta njohur Shqipërinë: ecje në natyrë në Alpe dhe në jug, dhe zbulim kulturor nëpër qytete, kala dhe vende arkeologjike. Çdo faqe ka të dhëna praktike, pyetje të shpeshta, burime zyrtare dhe lidhje me destinacionet ku mund t'i bëni. Itineraret janë ide, jo programe të konfirmuara; datat, çmimi dhe disponueshmëria konfirmohen pas verifikimit. Na shkruani për kërkesën tuaj nëse doni të planifikoni një udhëtim."
     },
     "kinds": {
       "destination": "Destinacion",
@@ -53,14 +55,16 @@
       "index_title": "Destinations in Albania — LimeTravel",
       "index_description": "Destinations in Albania with practical information, itinerary ideas and official sources. Write to us about your request.",
       "index_h1": "Destinations in Albania.",
-      "index_lead": "The Alps, the coast and the heritage towns: practical information, itinerary ideas and official sources. Price and availability are confirmed after verification."
+      "index_lead": "The Alps, the coast and the heritage towns: practical information, itinerary ideas and official sources. Price and availability are confirmed after verification.",
+      "index_intro": "Albania has the Alps in the north, the Ionian coast in the south and old towns with UNESCO-recognised heritage. For each destination, the pages below summarise the location, the season, how to get there from Tirana and an idea itinerary, with official sources you can check yourself. The price of a trip is not listed here: it is confirmed after checking dates, availability and conditions. If you have a date or an idea, write to us about your request and we will propose the options."
     },
     "activity": {
       "eyebrow": "Activities",
       "index_title": "Activities in Albania — LimeTravel",
       "index_description": "Hiking, cultural discovery and other activities in Albania, with practical information and official sources.",
       "index_h1": "Activities in Albania.",
-      "index_lead": "Ways to get to know Albania: hiking, heritage towns and more. Every page cites its sources and shows when it was last reviewed."
+      "index_lead": "Ways to get to know Albania: hiking, heritage towns and more. Every page cites its sources and shows when it was last reviewed.",
+      "index_intro": "The activities below show different ways of getting to know Albania: hiking in the Alps and in the south, and cultural discovery through towns, castles and archaeological sites. Every page has practical information, frequently asked questions, official sources and links to the destinations where you can do them. Itineraries are ideas, not confirmed programmes; dates, price and availability are confirmed after verification. Write to us about your request if you want to plan a trip."
     },
     "kinds": {
       "destination": "Destination",

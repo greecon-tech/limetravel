@@ -1,6 +1,6 @@
 {
- "attr.limetravel-udhetime-te-menduara": "LimeTravel: udhëtime të menduara me kujdes, nga ideja te kthimi. Informacion i qartë, rekomandime të kuruara dhe një person real që e ndjek kërkesën tuaj.",
- "attr.limetravel-udheto-me-shije": "LimeTravel — Udhëto me shije. Kthehu me kujtime.",
+ "attr.limetravel-udhetime-te-menduara": "Udhëtime turistike, bileta avioni dhe shërbime vizash turistike. Informacion i qartë dhe një person real që e ndjek kërkesën tuaj deri në kthim.",
+ "attr.limetravel-udheto-me-shije": "LimeTravel — Udhëtime turistike, bileta avioni dhe viza",
  "attr.udhetime-te-menduara-me": "Udhëtime të menduara me kujdes, nga ideja te kthimi. Na tregoni datat; ju propozojmë opsionet.",
  "attr.cfare-gjeni-ne-cdo": "Çfarë gjeni në çdo propozim",
  "attr.p-sh-city-break": "p.sh. city break, det, “ende s’e di”",
@@ -228,5 +228,9 @@
  "js.copy_failed": "Nuk u kopjua automatikisht. Mesazhi është i përzgjedhur — kopjojeni dhe na e dërgoni.",
  "header.destinacione": "Destinacione",
  "header.aktivitete": "Aktivitete",
- "privatesia.map-note": "Faqet e destinacioneve kanë një hartë opsionale. Ajo ngarkohet nga OpenStreetMap vetëm kur ju e shfaqni, dhe në atë moment shfletuesi juaj lidhet me serverët e OpenStreetMap, të cilët shohin adresën tuaj IP."
+ "privatesia.map-note": "Faqet e destinacioneve kanë një hartë opsionale. Ajo ngarkohet nga OpenStreetMap vetëm kur ju e shfaqni, dhe në atë moment shfletuesi juaj lidhet me serverët e OpenStreetMap, të cilët shohin adresën tuaj IP.",
+ "site.services": "Shërbimet e LimeTravel",
+ "site.service-trips": "Udhëtime turistike",
+ "site.service-flights": "Bileta avioni",
+ "site.service-visas": "Shërbime vizash turistike"
 }

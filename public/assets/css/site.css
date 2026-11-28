@@ -1402,6 +1402,13 @@ a:hover > .link .icon {
 .cards__all {
   margin-top: 28px;
 }
+.guide-intro {
+  margin-bottom: 40px;
+}
+.guide-intro p {
+  max-width: 68ch;
+  color: var(--muted);
+}
 .blog-list {
   padding-bottom: var(--section);
 }

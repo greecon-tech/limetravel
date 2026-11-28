@@ -22,6 +22,17 @@
     "description": "{{t:site.description}}",
     {{#WHATSAPP}}"telephone": "{{PHONE_TEL}}",{{/WHATSAPP}}
     {{#EMAIL}}"email": "{{EMAIL}}",{{/EMAIL}}
+    "areaServed": { "@type": "Country", "name": "Albania" },
+    "availableLanguage": ["sq", "en", "it", "de", "el"],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "{{t:site.services}}",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "{{t:site.service-trips}}" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "{{t:site.service-flights}}" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "{{t:site.service-visas}}" } }
+      ]
+    },
     "sameAs": ["https://www.instagram.com/{{INSTAGRAM}}/", "{{LINKEDIN}}"]
   }
   </script>
