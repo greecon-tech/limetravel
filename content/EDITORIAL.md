@@ -74,3 +74,8 @@ Të njëjtat rregulla fakti dhe SEO/AEO si për blogun, me këto shtesa (kontrol
 - Foto: çdo faqe guide ka `"photo": "<id>"` të regjistruar te `content/photos.json` (autor, licencë CC BY/CC BY-SA/CC0/PD, burimi në Wikimedia Commons)
   dhe skedarët `public/assets/img/places/<id>-800.webp`, `-1800.webp`, `-og.jpg`. Mos përdorni foto pa licencë të dokumentuar.
 - Harta: çdo destinacion ka `"map": {"line": true|false, "stops": [{name, lat, lon, day}]}`. Koordinatat verifikohen nga OpenStreetMap (Nominatim).
+
+## 8. Artikuj për viza dhe imigracion (rregull përputhshmërie)
+- Autoritetet kanadeze (IRCC) lejojnë të paguhen për këshilla vetëm përfaqësuesit e autorizuar (konsulentë të regjistruar, avokatë, noterë të Kebekut). Rregulla të ngjashme mund të ekzistojnë edhe për Mbretërinë e Bashkuar dhe SHBA.
+- Mos premtoni në artikuj ose te butonat që LimeTravel “aplikon për vizën tuaj” ose “këshillon për imigracion”. Thirrja te veprimi është për pyetje rreth udhëtimit; shihni `content/LEGAL-NOTES.md`.
+- Çdo artikull për viza duhet të thotë kush mund të ndihmojë me pagesë sipas burimit zyrtar, dhe se artikulli nuk është këshillë ligjore.
