@@ -8,7 +8,7 @@
   "summary": "Shqipëria është në listën e vendeve që kanë nevojë për vizë vizitori për Kanadanë; rruga e eTA me një vizë amerikane nuk vlen për shqiptarët. Tarifa është 100 dollarë kanadezë për person, plus 85 për biometrinë. IRCC punon vetëm me përfaqësues të paguar të autorizuar.",
   "date": "2026-12-01",
   "updated": "2026-12-01",
-  "reviewed": "2026-12-01",
+  "reviewed": "2026-12-08",
   "tags": ["viza për Kanadanë", "IRCC", "biometria", "udhëtime nga Shqipëria"],
   "faq": [
     {

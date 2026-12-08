@@ -8,7 +8,7 @@
   "summary": "Albania is on the list of countries whose citizens need a visitor visa for Canada; the eTA route with a US visa does not apply to Albanians. The fee is CAN$100 per person, plus CAN$85 for biometrics. IRCC only works with authorised paid representatives.",
   "date": "2026-12-01",
   "updated": "2026-12-01",
-  "reviewed": "2026-12-01",
+  "reviewed": "2026-12-08",
   "tags": ["Canada visa", "IRCC", "biometrics", "Albanian citizens"],
   "faq": [
     {

@@ -8,7 +8,7 @@
   "summary": "ETIAS nuk është ende në funksion dhe nuk mund të aplikohet për të; BE-ja do ta shpallë datën disa muaj para nisjes. EES, që regjistron fotografinë dhe gjurmët e gishtave në kufi, funksionon plotësisht që nga 10 prill 2026 dhe vlen për shtetasit jo-BE në qëndrime të shkurtra, përfshirë shqiptarët.",
   "date": "2026-11-23",
   "updated": "2026-11-24",
-  "reviewed": "2026-12-01",
+  "reviewed": "2026-12-08",
   "tags": ["ETIAS", "EES", "Schengen", "udhëtime nga Shqipëria"],
   "faq": [
     {

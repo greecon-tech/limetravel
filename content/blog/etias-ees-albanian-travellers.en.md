@@ -8,7 +8,7 @@
   "summary": "ETIAS is not yet in operation and cannot be applied for; the EU says it will announce the start date several months in advance. The Entry/Exit System, which records a photo and fingerprints at the border, has been fully in place since 10 April 2026 and covers non-EU nationals on short stays, including Albanian citizens.",
   "date": "2026-11-23",
   "updated": "2026-11-24",
-  "reviewed": "2026-12-01",
+  "reviewed": "2026-12-08",
   "tags": ["ETIAS", "EES", "Schengen", "Albanian passport"],
   "faq": [
     {
