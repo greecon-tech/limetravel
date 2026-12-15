@@ -7,7 +7,6 @@ Shtoni tema nga lajmet e industrisë, pyetjet që vijnë te WhatsApp/Instagram d
 5. Pasaporta biometrike: vlefshmëria e kërkuar nga vendet Schengen dhe Britania (burime: ministria, BE). SHTYRË më 01.12.2026: konfirmohen vetëm rregulli Schengen (të paktën 3 muaj pas daljes, e lëshuar brenda 10 viteve, Your Europe) dhe ai i MB-së (e vlefshme për gjithë qëndrimin, gov.uk). EUR-Lex u kthye bosh; mungojnë kushti biometrik për Shqipërinë (Reg. 2018/1806), vlefshmëria dhe tarifa shqiptare e pasaportës, dhe faqe zyrtare shqiptare (mb.gov.al, e-albania). Provoni sërish me burimet origjinale
 7. Rregullat e bagazhit të dorës: artikujt e ndaluar (lëngjet u mbuluan më 24.11.2026; shtoni vetëm nëse ka ndryshime)
 9. Sigurimi i udhëtimit: kur kërkohet dhe çfarë mbulon (burime: autoritetet, rregulla të vizave)
-10. Udhëtim në Greqi, Itali dhe Turqi nga Shqipëria: dokumentet dhe afatet (burime: ministritë)
 
 ## Të publikuara
 - 2026-11-23: ETIAS dhe EES për shqiptarët (`etias-ees-albanian-travellers`)
@@ -20,3 +19,5 @@ Shtoni tema nga lajmet e industrisë, pyetjet që vijnë te WhatsApp/Instagram d
 - 2026-12-08: Vizitë në Shqipëri: hyrja, paratë dhe drejtimi (`visiting-albania-entry-money-roads`)
 - 2026-12-08: Udhëtim me fëmijë nga Shqipëria: dokumentet dhe pëlqimi (`children-travel-documents-albania`). Mbetet e hapur: baza ligjore shqiptare për letrën e autorizimit (ri-provoni me qbz.gov.al, asp.gov.al ose pyesni Policinë e Kufirit)
 - 2026-12-08: rishikim i ETIAS dhe i vizës së MB-së: pa ndryshime të konfirmuara
+- 2026-12-15: Turqia, Greqia dhe Italia nga Shqipëria: dokumentet (`turkey-greece-italy-documents-albanians`). Mbeten të pakonfirmuara: fjalia e plotë për vlefshmërinë e pasaportës në Turqi (60 ditë/6 muaj, përmbledhje e cunguar), e-viza dhe letërnjoftimi për Turqinë, lista ligjore e shteteve pa vizë (EUR-Lex bosh), oraret e pikave kufitare, tragetet, faqet zyrtare greke/italiane
+- 2026-12-15: rishikim i ETIAS (korrigjuar: faqja polake nuk u lexua), vizës së MB-së dhe asaj të Kanadasë: pa ndryshime të konfirmuara. Tema 2 (viza SHBA) dhe 5 (pasaporta biometrike) mbeten të shtyra: travel.state.gov nuk lexohet pa rrugë anashkalimi, EUR-Lex bosh
