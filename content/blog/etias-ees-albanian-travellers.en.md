@@ -17,7 +17,7 @@
     },
     {
       "q": "When will ETIAS start?",
-      "a": "No date has been set. The official site says the EU will announce the start date several months before launch. The earlier target was the end of 2026; a Polish government notice from September 2026 speaks of 2027, but as of 24 November 2026 we have found no start date announced by the EU."
+      "a": "No date has been set. The official site says the EU will announce the start date several months before launch. The earlier target was the end of 2026; a Polish government page (September 2026), which we did not read ourselves, speaks of 2027, but as of 15 December 2026 we have found no start date announced by the EU."
     },
     {
       "q": "How much will ETIAS cost and how long is it valid?",
@@ -42,7 +42,7 @@
     { "title": "EU Delegation to Albania: information on ETIAS", "url": "https://www.eeas.europa.eu/delegations/albania/information-european-travel-information-and-authorisation-system-etias-0_en" },
     { "title": "European Commission: ETIAS will cost EUR 20 (17 July 2025)", "url": "https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en" },
     { "title": "Official EU travel portal: ETIAS", "url": "https://travel-europe.europa.eu/etias_en" },
-    { "title": "Government of Poland: ETIAS planned for 2027 (18 September 2026)", "url": "https://www.gov.pl/web/venezuela-en/introduction-of-etias-in-2027-upcoming-changes-to-travel-requirements-for-the-schengen-area-and-cyprus" },
+    { "title": "Government of Poland: ETIAS planned for 2027 (seen only in search results, not read)", "url": "https://www.gov.pl/web/venezuela-en/introduction-of-etias-in-2027-upcoming-changes-to-travel-requirements-for-the-schengen-area-and-cyprus" },
     { "title": "Travelweek: more than 150 fake ETIAS websites (16 October 2026)", "url": "https://www.travelweek.ca/news/destinations/more-than-150-fake-etias-websites-prompt-traveller-warning/" }
   ]
 }
@@ -68,7 +68,7 @@ ETIAS (European Travel Information and Authorisation System) is a travel authori
 
 ## When will ETIAS start?
 
-As of 24 November 2026 no start date has been announced by the EU. The official EU site says the system is “currently not in operation”, that no applications are being collected, and that the EU will announce the start date several months before launch. The Commission’s earlier target was the end of 2026. A Polish government notice dated 18 September 2026 says the launch is planned for 2027, with the date to be communicated later. That is a national source, not a start date announced by the EU, so we do not treat it as a confirmed date.
+As of 15 December 2026 no start date has been announced by the EU. The official EU site says the system is “currently not in operation”, that no applications are being collected, and that the EU will announce the start date several months before launch. The Commission’s earlier target was the end of 2026. A Polish government web page (September 2026) is reported to say that the launch is planned for 2027, but we only saw it in search results and did not read it ourselves; in any case it is not a start date announced by the EU, so we do not treat it as a confirmed date.
 
 Practical advice: do not plan anything on the assumption that ETIAS starts on a particular date. We will update this article when a date is announced.
 
@@ -83,7 +83,7 @@ According to the same page the authorisation is valid for 3 years and allows mul
 | Aspect | EES | ETIAS |
 |---|---|---|
 | What it is | Photo and fingerprints recorded at the border | Travel authorisation requested online before travel |
-| Status on 24 November 2026 | Fully in force since 10 April 2026 | Not in operation; start date not announced |
+| Status on 15 December 2026 | Fully in force since 10 April 2026 | Not in operation; start date not announced |
 | When it happens | At the border, during the check | Before departure, on the official website |
 | Who it applies to | Non-EU nationals on short stays | Nationals of visa-free countries, including Albania |
 
