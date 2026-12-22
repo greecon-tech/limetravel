@@ -7,8 +7,8 @@
   "description": "What official pages say about visas, passport validity, the 90/180 rule, EES and ETIAS for Albanians visiting Turkey, Greece and Italy.",
   "summary": "Albanians can visit Turkey visa-free for up to 90 days in six months, and the Schengen area (Greece, Italy) for up to 90 days in any 180. Turkey asks for passport validity beyond the stay, Schengen for 3 months after departure. EES registration is now in operation; ETIAS is not yet required.",
   "date": "2026-12-15",
-  "updated": "2026-12-15",
-  "reviewed": "2026-12-15",
+  "updated": "2026-12-22",
+  "reviewed": "2026-12-22",
   "tags": [
     "Turkey",
     "Greece",
@@ -95,7 +95,7 @@ In practice, expect to register at the border on your first trip, which can add 
 
 ## ETIAS: no action yet
 
-The EEAS page we read says that ETIAS is not yet operational, that the EU will announce the exact start date several months before launch, and that no action is required from travellers at this point. The page is inconsistent on timing, mentioning both mid-2026 and the last quarter of 2026, so it may be out of date. We could not read the Commission’s own ETIAS page today, so we cannot say whether a date has since been announced. Check the official EU travel pages before you book. Our article on ETIAS and EES for Albanian travellers is kept up to date with what we can confirm.
+The EEAS page we read says that ETIAS is not yet operational, that the EU will announce the exact start date several months before launch, and that no action is required from travellers at this point. The page is inconsistent on timing, mentioning both mid-2026 and the last quarter of 2026, so it may be out of date. eu-LISA said on 4 December 2026 that work continues towards ETIAS entering into operation in 2027, subject to preconditions; the Commission has announced no exact date. We could not read the Commission’s own ETIAS page today, so we cannot say whether a date has since been announced. Check the official EU travel pages before you book. Our article on ETIAS and EES for Albanian travellers is kept up to date with what we can confirm.
 
 ## Driving to Greece
 

@@ -7,8 +7,8 @@
   "description": "Çfarë thonë faqet zyrtare për vizat, vlefshmërinë e pasaportës, rregullin 90/180, EES dhe ETIAS për shqiptarët që vizitojnë Turqinë, Greqinë dhe Italinë.",
   "summary": "Shqiptarët mund të vizitojnë Turqinë pa vizë deri në 90 ditë në gjashtë muaj dhe zonën Schengen (Greqia, Italia) deri në 90 ditë në çdo 180. Turqia kërkon pasaportë të vlefshme përtej qëndrimit, Schengen 3 muaj pas nisjes. Regjistrimi EES tani funksionon; ETIAS ende nuk kërkohet.",
   "date": "2026-12-15",
-  "updated": "2026-12-15",
-  "reviewed": "2026-12-15",
+  "updated": "2026-12-22",
+  "reviewed": "2026-12-22",
   "tags": [
     "Turqia",
     "Greqia",
@@ -95,7 +95,7 @@ Në praktikë, prisni të regjistroheni në kufi në udhëtimin e parë, gjë q�
 
 ## ETIAS: nuk kërkohet veprim ende
 
-Faqja e SHKSJ-së (EEAS) që lexuam thotë se ETIAS ende nuk është operativ, se BE-ja do ta njoftojë datën e saktë të fillimit disa muaj përpara nisjes dhe se udhëtarëve nuk u kërkohet asnjë veprim për momentin. Faqja nuk është e qëndrueshme për afatin: përmend si mesin e vitit 2026, ashtu edhe tremujorin e fundit të 2026, ndaj mund të jetë e vjetruar. Sot nuk mundëm ta lexonim faqen e Komisionit për ETIAS, ndaj nuk dimë nëse është njoftuar ndonjë datë. Kontrolloni faqet zyrtare të BE-së para rezervimit. Artikulli ynë për ETIAS dhe EES për udhëtarët shqiptarë mbahet i përditësuar me atë që mund të konfirmojmë.
+Faqja e SHKSJ-së (EEAS) që lexuam thotë se ETIAS ende nuk është operativ, se BE-ja do ta njoftojë datën e saktë të fillimit disa muaj përpara nisjes dhe se udhëtarëve nuk u kërkohet asnjë veprim për momentin. Faqja nuk është e qëndrueshme për afatin: përmend si mesin e vitit 2026, ashtu edhe tremujorin e fundit të 2026, ndaj mund të jetë e vjetruar. eu-LISA tha më 4 dhjetor 2026 se puna vazhdon drejt hyrjes në funksion të ETIAS në 2027, me kusht parakushtet; Komisioni nuk ka shpallur datë të saktë. Sot nuk mundëm ta lexonim faqen e Komisionit për ETIAS, ndaj nuk dimë nëse është njoftuar ndonjë datë. Kontrolloni faqet zyrtare të BE-së para rezervimit. Artikulli ynë për ETIAS dhe EES për udhëtarët shqiptarë mbahet i përditësuar me atë që mund të konfirmojmë.
 
 ## Me makinë drejt Greqisë
 
